@@ -6,7 +6,7 @@ Placify is a campus placement preparation portal built with React and Vite. It b
 
 **Live site:** https://guptaprince07.github.io/Code-Craft/
 
-> Built by **Team Code Craft**. Placify is a front-end project: it runs entirely in the browser and has no backend yet.
+> Built by **Team Code Craft**. Placify is a front-end project: it runs entirely in the browser.
 
 ---
 
