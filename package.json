@@ -1,8 +1,8 @@
 {
-  "name": "code-craft",
+  "name": "placify",
   "private": true,
   "version": "1.0.0",
-  "description": "Placement Preparation Portal — built by Team Code Craft",
+  "description": "Placement Preparation Portal — built by Team Code Craft — now Placify",
   "type": "module",
   "scripts": {
     "dev": "vite",
