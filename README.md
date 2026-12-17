@@ -6,7 +6,7 @@ Placify is a campus placement preparation portal built with React and Vite. It b
 
 **Live site:** https://guptaprince07.github.io/Code-Craft/
 
-> Built by **Team Code Craft**. Placify is a front-end project: it runs entirely in the browser.
+> Built by **Team Code Craft**. Placify is a front-end project: it runs entirely in the browser, with no backend yet.
 
 ---
 
@@ -22,13 +22,13 @@ Placify is a campus placement preparation portal built with React and Vite. It b
 - **Résumé builder:** live preview and PDF download through the print dialog.
 - **Live module search** with a "More modules coming soon" state when nothing matches.
 - **Onboarding:** a first-visit question about your goal and level builds a study plan on the home page.
-- **Sign-in:** email accounts and Google login.
+- **Sign-in:** email accounts, plus Google login (needs a Google Client ID, see below).
 - **UI:** dark theme, 3D hero with mouse parallax, tilt and spotlight cards, scroll reveal animations, image gallery carousel, toasts, page transitions, and a fully responsive layout with a hamburger menu and a mobile tab bar.
 - **Accessibility:** keyboard-focusable cards, real links, visible focus rings, reduced-motion support.
 
 ## Tech stack
 
-- React 18 (hooks: `useState`, `useEffect`, `useRef`, `useMemo`)
+- React 18 (hooks: `useState`, `useEffect`, `useRef`)
 - Vite 5
 - Plain CSS (no UI framework)
 - Hash-based routing (no router dependency, so GitHub Pages works without extra setup)
